@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Local Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+client/.env
+client/.env.local
+
+# Production Build Output
+dist/
+client/dist/
+
+# IDE & Editor Configs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Gemini / Antigravity Agent logs and workspace directories
+.gemini/
+.agents/
+.cortex/
+*.log
+cortex.json
+task.md
+walkthrough.md
+implementation_plan.md
+task_list.md
+/scratch/
